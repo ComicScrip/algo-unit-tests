@@ -5,8 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "jest",
-    "test:watch": "jest --watch",
-    "build": "tsc"
+    "test:watch": "jest --watch"
   },
   "repository": {
     "type": "git",

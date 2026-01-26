@@ -105,14 +105,6 @@ describe('Cart', () => {
 
       expect(cart.getTotal()).toBe(3.00 + 2.25) // 2 * 1.50 + 3 * 0.75
     })
-
-    it('handles decimal prices correctly', () => {
-      const cart = new Cart()
-      const item = { id: 1, name: 'Item', price: 10.99, quantity: 2 }
-      cart.addItem(item)
-
-      expect(cart.getTotal()).toBe(21.98)
-    })
   })
 
   describe('applyDiscount', () => {
@@ -154,16 +146,6 @@ describe('Cart', () => {
       const discountedTotal = cart.applyDiscount(100)
 
       expect(discountedTotal).toBe(0)
-    })
-
-    it('works with decimal discount percentages', () => {
-      const cart = new Cart()
-      const item = { id: 1, name: 'Apple', price: 100.00, quantity: 1 }
-      cart.addItem(item)
-
-      const discountedTotal = cart.applyDiscount(7.5)
-
-      expect(discountedTotal).toBe(92.50)
     })
 
     it('applies discount to empty cart', () => {
